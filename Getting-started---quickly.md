@@ -1,6 +1,6 @@
 So you want to get going? Brilliant. This guide will show you how to quickly get started and run EpPOS. It isn't the *proper* way of doing this by any means and will only allow you to access EpPOS from the machine you are running it on.
 
-If you want to properly set up EpPOS, with support for multiple users, you can check out Getting started - properly.
+If you want to properly set up EpPOS, with support for multiple users, you can check out [Getting started - properly](Getting-started---properly).
 
 **WARNING:** *Are you running Windows? Please follow [this amazing guide](https://docs.djangoproject.com/en/1.11/howto/windows/), made by the lovely folks from Django.*
 
