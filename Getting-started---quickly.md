@@ -35,4 +35,4 @@ You'll now need a superuser account to log in and create more users and products
 ## Run it!
 Now you can run the command `python3 manage.py runserver` to start a local instance of EpPOS! You can access it by typing `localhost:8000/pos` in your web browser of choice. To stop the server, press Control-C in the terminal window.
 
-I can now redirect you to the [First run](first_run.md) page to get going with actually using EpPOS.
+I can now redirect you to the [First run](First-run) page to get going with actually using EpPOS.
