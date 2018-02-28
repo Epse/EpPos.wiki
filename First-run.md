@@ -1,7 +1,7 @@
 So, you have your EpPOS instance up and running and you are logged in. What now?
 
 # The Admin page
-Click on the *Admin* link in the black top bar of EpPOS. If you are on mobile, I'd recommend not doing that since the admin page is not yet optimized for that, but the link is in the hamburger menu.
+Click on the *Admin* link in the black top bar of EpPOS. If you are on mobile, the link is in the hamburger menu.
 
 ![A screenshot of the admin start page](https://stefpletinck.be/img/eppos_admin_home.png)
 This is what you should see.
