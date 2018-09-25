@@ -4,7 +4,7 @@ More details for geeks underneath the instructions.
 
 ## Setup
 Make sure you have Docker and Docker-compose installed.
-For quick and easy deployment on port 8001, we have a management script.
+For quick and easy deployment on port 80, we have a management script.
 You can simply run `./manage.sh setup` and it will ask you for a superuser username, email and password and run EpPos as a daemon (service) in the background. Run `./manage.sh down` to stop it.
 
 If you don't want to run my script, are not on Linux or Mac OS, or want to run the production config (on port 80, no SSL), you can run `docker-compose -f docker-compose-prod.yml up -d --build` to build the images and run them.
