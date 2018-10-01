@@ -4,5 +4,5 @@ EpPOS is a simple POS system that runs on a web server and then allows you to ta
 This Wiki should provide you with all information you need to get going and use EpPOS or even develop on it!
 
 You can use the links on the right hand side to get where you want to go, or use one of these:
-- [Getting started for development](Getting-started---quickly)
+- [Getting started for development](Getting-started---development)
 - [Getting started for deployment](Getting-started---Docker)
